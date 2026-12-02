@@ -48,6 +48,10 @@ Required env: IDEX credentials (`IDEX_USER`, `IDEX_PASSWORD`, `IDEX_BASE_URL`), 
 
 11 test files (`php artisan test` → 69 passing, 6 skipped pending rewrite against the current callback contract): unit tests for the OTP/callback services and the rebill gap/streak calculators; feature tests for every reconciliation command.
 
+## Hire me
+
+I take fixed-scope payment and billing work in Laravel and PHP on Fiverr: [Stripe webhook and payment fixes for Laravel](https://www.fiverr.com/evgen_2304/integrate-stripe-payments-subscriptions-and-webhooks-in-php-laravel)
+
 ## License
 
 Published for portfolio review. All rights reserved — not licensed for reuse.
